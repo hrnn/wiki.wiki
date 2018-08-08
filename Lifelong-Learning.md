@@ -1,5 +1,9 @@
 ## Courses
 
+### TODO
+
+- [Mindshift: Break Through Obstacles to Learning and Discover Your Hidden Potential](https://www.coursera.org/learn/mindshift)
+
 ## Books
 
 - Pragmatic Thinking and Learning: Refactor Your Wetware by Andy Hunt
