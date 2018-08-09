@@ -1,8 +1,12 @@
 ## Courses
 
+- [Modeling Report: Elon Musk's Business & Learning Strategies | udemy](https://www.udemy.com/elon-musk/)
+
+
 ### TODO
 
 - [Mindshift: Break Through Obstacles to Learning and Discover Your Hidden Potential](https://www.coursera.org/learn/mindshift)
+
 
 ## Books
 
