@@ -1,3 +1,9 @@
+## Reading Techniques 
+
+- [Learn Speed Reading & Boost Memory | udemy](https://www.udemy.com/become-a-superlearner-2-speed-reading-memory-accelerated-learning/)
+
+## Writing Techniques
+
 ## Courses
 
 - [Modeling Report: Elon Musk's Business & Learning Strategies | udemy](https://www.udemy.com/elon-musk/)
