@@ -8,6 +8,7 @@ One suggestion from Pragmatic Thinking and Learning book by Andy Hunt is to have
 
 - [Julia Evans](jvns.ca)
 - [Brendan Gregg](www.brendangregg.com)
+- [Algorithms Weekly by Petr Mitrichev](petr-mitrichev.blogspot.com)
 
 
 ## tests
