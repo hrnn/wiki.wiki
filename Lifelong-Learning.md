@@ -1,6 +1,9 @@
 ## Courses
 
 - [Modeling Report: Elon Musk's Business & Learning Strategies | udemy](https://www.udemy.com/elon-musk/)
+- [University Studies for Student Veterans - edX](https://www.edx.org/course/university-studies-student-veterans-columbiax-ussv101x)
+> Although this course is targeted to veterans actually only interviews are very specific, the content in general is for everybody , it contains many interesting techniques you can try.
+
 
 
 ### TODO
