@@ -8,6 +8,7 @@ One suggestion from Pragmatic Thinking and Learning book by Andy Hunt is to have
 
 - [Nathan Wailes](https://nathanwailes.atlassian.net/wiki/spaces/MTOVT/overview?mode=global)
 - [Yoshua Wuyts](https://yoshuawuyts.gitbooks.io/knowledge/content/)
+- [Andrew Noske](http://andrewnoske.com/wiki/Main_Page)
 
 ## Blogs I follow 
 
