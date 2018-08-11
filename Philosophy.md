@@ -4,6 +4,8 @@
 
 ## Books
 
+- The Tao of Physics by Fritjof Capra
+
 ## Articles
 
 ### Aymara
