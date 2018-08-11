@@ -7,6 +7,7 @@ One suggestion from Pragmatic Thinking and Learning book by Andy Hunt is to have
 ## Personal wikis
 
 - [Nathan Wailes](https://nathanwailes.atlassian.net/wiki/spaces/MTOVT/overview?mode=global)
+- [Yoshua Wuyts](https://yoshuawuyts.gitbooks.io/knowledge/content/)
 
 ## Blogs I follow 
 
