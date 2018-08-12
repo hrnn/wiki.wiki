@@ -29,3 +29,7 @@
 ## Articles
 
 - [Ten Simple Rules for Lifelong Learning, According to Hamming](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004020)
+
+# Moocs
+
+- Learning is not linear, taking a mooc course should no be linear neither, think about Elon Musk semantic tree example.
