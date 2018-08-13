@@ -38,3 +38,7 @@ When I started using moocs for learning, I failed to finish them, not only faili
 ## Notes
 
 - Learning is not linear, taking a mooc course should no be linear neither, think about Elon Musk semantic tree example.
+
+# π Model
+
+- [Should You Listen to Music While Studying, The Pi Model and More w/ Dr. Barb Oakley | Scott Young](https://www.youtube.com/watch?v=uDtA9cWNUYY)
