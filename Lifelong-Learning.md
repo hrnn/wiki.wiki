@@ -42,3 +42,17 @@ When I started using moocs for learning, I failed to finish them, not only faili
 # π Model
 
 - [Should You Listen to Music While Studying, The Pi Model and More w/ Dr. Barb Oakley | Scott Young](https://www.youtube.com/watch?v=uDtA9cWNUYY)
+
+# Learning Projects
+
+## Georgia Tech OMS CS 2019
+
+- [MIT Challenge | Scott Young](https://www.scotthyoung.com/blog/myprojects/mit-challenge-2/)
+
+### Available courses at Udacity
+
+| Course  | Completed |
+| ------- | --------- |
+| Operating Systems | N |
+| Networking | N |
+| Advanced Algorithms | N |
