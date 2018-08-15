@@ -7,3 +7,7 @@
 ## Spring
 
 ## Hibernate
+
+# Software Architecture
+
+## Design Patterns
