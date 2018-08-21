@@ -29,6 +29,9 @@
 ## Articles
 
 - [Ten Simple Rules for Lifelong Learning, According to Hamming](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004020)
+- [The FAST Learning Framework](https://www.contemplationsblog.com/blog/fast-learning)
+- [How to Study Machine Learning](https://www.youtube.com/watch?v=waXHrc2m9K8)
+  - The techniques described in this video can be applied in any topic.
 
 # Moocs
 
