@@ -16,6 +16,8 @@
 
 ## HTTP
 
+### Proxies
+
 #### Identity domain
 
 #### SAML
