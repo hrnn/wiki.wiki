@@ -9,6 +9,8 @@
 
 # Java
 
+## JVM
+
 ## Spring
 
 ## Hibernate
@@ -16,6 +18,10 @@
 # Software Architecture
 
 ## Object Oriented Design
+
+## Behavior Driven Development
+
+## Domain Driven Development
 
 ## Design Patterns
 
@@ -29,6 +35,8 @@
 
 ### Messaging 
 
+### Microservices
+
 ### Twelve-Factor app principles
 
 - [Twelve-Factor app](https://12factor.net/)
@@ -38,6 +46,28 @@
 ### REST
 
 ## GraphQL
+
+# Data Bases
+
+## RDBMS
+
+### Schema Design 
+
+### Multidimensional Data Modeling
+
+### ELT 
+
+### ETL by Design
+
+### Oracle
+
+## NoSQL
+
+### MongoDB
+
+### RabbitMQ
+
+### Redis
 
 # Performance
 
