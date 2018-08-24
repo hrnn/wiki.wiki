@@ -12,4 +12,19 @@
 
 - High Performance Browser Networking by Ilya Grigorik
 
+# Protocols
+
+## HTTP
+
+#### Identity domain
+
+#### SAML
+
+#### OAuth 2.0
+
+#### SSO
+
+#### SCEP
+
 # Software Defined Networking
+
