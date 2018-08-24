@@ -33,6 +33,10 @@
 
 ### Publish-Subscribe
 
+### Event Sourcing 
+
+### CQRS
+
 ### Streaming
 
 ### Messaging 
@@ -74,3 +78,16 @@
 # Performance
 
 # Security
+
+## Buffer Overflows
+
+## Cross-Site Scripting
+
+## Same Origin Policy
+
+## CORS
+
+## Remote Code Execution
+
+- [Remote Code Execution on a Facebook server](https://blog.scrt.ch/2018/08/24/remote-code-execution-on-a-facebook-server/)
+
