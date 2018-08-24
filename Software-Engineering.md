@@ -21,9 +21,13 @@
 
 ### SOLID
 
-### Event Architecture
+### Event Driven Architecture
 
 ### Publish-Subscribe
+
+### Streaming
+
+### Messaging 
 
 ### Twelve-Factor app principles
 
