@@ -97,3 +97,10 @@
 
 - [Remote Code Execution on a Facebook server](https://blog.scrt.ch/2018/08/24/remote-code-execution-on-a-facebook-server/)
 
+# Practices
+
+## TDD 
+
+### Articles
+
+- [Red, Green, Refactor](https://www.codecademy.com/articles/tdd-red-green-refactor)
