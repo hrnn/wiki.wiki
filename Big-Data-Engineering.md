@@ -1,6 +1,6 @@
 ## Courses
 
-- [Big Data for Data Engineers Specialization](https://www.coursera.org/specializations/big-data-engineering)
+- [Big Data for Data Engineers Specialization | coursera](https://www.coursera.org/specializations/big-data-engineering)
 
 ## Books
 
@@ -10,3 +10,9 @@
 
 - Designing Data-Intensive Applications by Martin Kleppmann
 - Streaming Systems: The What, Where, When, and How of Large-Scale Data Processing by Tyler Akidau, Slava Chernyak, Reuven Lax
+
+# Distributed Systems
+
+## Courses
+
+- [Cloud Computing Specialization | coursera](https://www.coursera.org/specializations/cloud-computing)
