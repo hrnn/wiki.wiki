@@ -14,6 +14,14 @@
 
 # Protocols
 
+## Routing
+
+### Articles
+
+- [LLTR Часть 1: Первые шаги в OMNeT++ и INET](https://zirokyl.github.io/LLTR-Simulation-Model/a1/)
+- [LLTR Часть 2: Алгоритм определения топологии сети по собранной статистике](https://zirokyl.github.io/LLTR-Simulation-Model/a2/)
+
+
 ## HTTP
 
 ### Proxies
