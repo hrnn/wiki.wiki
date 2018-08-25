@@ -16,3 +16,7 @@
 ## Courses
 
 - [Cloud Computing Specialization | coursera](https://www.coursera.org/specializations/cloud-computing)
+
+## Articles
+
+- [What is a distributed systems engineer?](https://blog.ably.io/what-is-a-distributed-systems-engineer-f6c1d921acf8)
