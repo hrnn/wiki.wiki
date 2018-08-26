@@ -38,3 +38,12 @@
 
 # Software Defined Networking
 
+## Network function virtualization
+
+## Deep packet inspection
+
+## Openflow
+
+## DPDK - Data Plane Development Kit
+
+## VPP - Vector Packet Processing
