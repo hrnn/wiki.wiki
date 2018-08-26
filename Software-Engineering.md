@@ -11,6 +11,10 @@
 
 # Python
 
+## Courses
+
+- [Программирование на Python Specialization | coursera](https://www.coursera.org/specializations/programming-in-python)
+
 ## Frameworks
 
 - [Twisted](https://twistedmatrix.com/trac/)
