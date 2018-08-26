@@ -19,6 +19,7 @@
 
 - [Twisted](https://twistedmatrix.com/trac/)
 - [Tornado](www.tornadoweb.org/)
+- [Celery](www.celeryproject.org/)
 - [Airflow](https://airflow.apache.org/)
 - [Luigi](https://github.com/spotify/luigi)
 
@@ -99,6 +100,12 @@
 ### Oracle
 
 ## NoSQL
+
+- [Tarantool](https://www.tarantool.io/en/developers/)
+- [Druid](http://druid.io/)
+- [ClickHouse](https://clickhouse.yandex/)
+- [Ceph](https://ceph.com/)
+
 
 ### MongoDB
 
