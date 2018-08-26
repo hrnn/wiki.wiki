@@ -11,13 +11,33 @@
 
 # Python
 
+## Frameworks
+
+- [Twisted](https://twistedmatrix.com/trac/)
+- [Tornado](www.tornadoweb.org/)
+
+
 # Java
 
 ## JVM
 
 ## Spring
 
+### Spring Core
+
+### Spring JDBC
+
+### Spring MVC
+
+### Spring Boot
+
+### Hystrix
+
+
 ## Hibernate
+
+### Jooq
+### Flyway
 
 ### Caching
 
