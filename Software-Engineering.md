@@ -87,6 +87,12 @@
 
 # Data Bases
 
+## Internals
+
+### Papers
+
+- [How to Architect a Query Compiler, Revisited](https://www.cs.purdue.edu/homes/rompf/papers/tahboub-sigmod18.pdf)
+
 ## RDBMS
 
 ### Schema Design 
