@@ -137,6 +137,14 @@
 
 # Practices
 
+## Reading Code
+
+Skill required to learn new codebases, review pull requests, learn from others.
+
+### Tools
+
+- Code Navigation Engine [Sourcegraph](https://about.sourcegraph.com)
+
 ## TDD 
 
 ### Articles
