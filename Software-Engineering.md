@@ -132,7 +132,13 @@
 
 ## Buffer Overflows
 
-## Cross-Site Scripting
+## XSS - Cross-Site Scripting
+
+## CSRF - Cross-Site Request Forgery
+
+## Serialization Attacks
+
+- [How I found a $5,000 Google Maps XSS (by fiddling with Protobuf)](https://medium.com/@marin_m/how-i-found-a-5-000-google-maps-xss-by-fiddling-with-protobuf-963ee0d9caff)
 
 ## Same Origin Policy
 
