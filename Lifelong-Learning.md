@@ -4,6 +4,12 @@
 
 ## Writing Techniques
 
+### Lecture Notes
+
+- Visible on github
+- Jupyter Notebook
+- Markdown
+
 ## Courses
 
 - [Modeling Report: Elon Musk's Business & Learning Strategies | udemy](https://www.udemy.com/elon-musk/)
