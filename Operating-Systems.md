@@ -6,7 +6,7 @@
 
 ## Kernel
 
-## cContainerization Technologies 
+## Containerization Technologies 
 
 - Docker
 - Containerd
