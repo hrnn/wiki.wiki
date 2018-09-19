@@ -8,6 +8,10 @@
 
 - Guide to Competitive Programming Learning and Improving Algorithms Through Contests by Laaksonen, Antti
 
+- [Competitive Programmer's Handbook](https://cses.fi/book.pdf) by Antti Laaksonen
+
+- [Handbook of geometry for competitive programmers](https://vlecomte.github.io/cp-geo.pdf) by Victor Lecomte
+
 ### TODO
 
 ## Training Camps
