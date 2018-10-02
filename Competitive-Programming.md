@@ -15,3 +15,6 @@
 ### TODO
 
 ## Training Camps
+
+- [Training Camp Argentina](http://trainingcamp.org.ar/)
+- [Brazilian ICPC Summer School - Unicamp](http://maratona.ic.unicamp.br/BrazilianICPCSummerSchool2018/)

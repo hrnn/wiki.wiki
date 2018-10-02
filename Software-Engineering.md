@@ -127,8 +127,14 @@ Skill required to learn new codebases, review pull requests, learn from others.
 
 - Code Navigation Engine [Sourcegraph](https://about.sourcegraph.com)
 
-## TDD 
+## Debugging
 
-### Articles
+## Refactoring
+
+## Testing
+
+### TDD 
+
+#### Articles
 
 - [Red, Green, Refactor](https://www.codecademy.com/articles/tdd-red-green-refactor)
