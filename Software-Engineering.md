@@ -23,37 +23,6 @@
 - [Airflow](https://airflow.apache.org/)
 - [Luigi](https://github.com/spotify/luigi)
 
-# Java
-
-## JVM
-
-## Concurrency and Parallelism
-
-### Courses
-
-- [Parallel, Concurrent, and Distributed Programming in Java Specialization | coursera](https://www.coursera.org/specializations/pcdp)
-
-
-## Spring
-
-### Spring Core
-
-### Spring JDBC
-
-### Spring MVC
-
-### Spring Boot
-
-### Hystrix
-
-
-## Hibernate
-
-### Jooq
-### Flyway
-
-### Caching
-
 # Software Architecture
 
 ## Object Oriented Design
