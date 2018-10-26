@@ -8,3 +8,9 @@
 ### Tools
 
 - [grip](https://github.com/joeyespo/grip) - Preview readmes, docs and wikis that are hosted at github locally. 
+
+# Tracking
+
+## Tools
+
+- https://toggl.com - Best time tracker to track everything in your life
