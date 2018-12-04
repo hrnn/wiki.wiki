@@ -12,6 +12,7 @@
 
 - [Handbook of geometry for competitive programmers](https://vlecomte.github.io/cp-geo.pdf) by Victor Lecomte
 
+- Dynamic Programming for Coding Interviews: A Bottom-Up approach to problem solving by Meenakshi
 ### TODO
 
 ## Training Camps
