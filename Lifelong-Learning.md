@@ -54,6 +54,12 @@ When I started using moocs for learning, I failed to finish them, not only faili
 
 # Learning Projects
 
+## Distributed Systems (2017-2018)
+
+## Artificial Intelligence 2018
+
+- [x] Join Local School of AI Chapter 
+
 ## Georgia Tech OMS CS 2019
 
 - [MIT Challenge | Scott Young](https://www.scotthyoung.com/blog/myprojects/mit-challenge-2/)
