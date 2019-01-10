@@ -55,6 +55,12 @@
 
 - [Twelve-Factor app](https://12factor.net/)
 
+## Fault Tolerance Patterns
+
+### Books
+
+- Patterns for Fault Tolerant Software by Robert Hanmer
+
 ## API Design
 
 ### REST
