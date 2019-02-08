@@ -20,6 +20,11 @@
 
 # Engineering
 
+## David Cancel
+
+### Interviews
+- [Founder Dialogues with Drift Co-founder David Cancel|yt](https://www.youtube.com/watch?v=rJJWDP2gLh0)
+
 ## [Mauricio Poppe](https://www.mauriciopoppe.com)
 
 ## Jeff Dean
