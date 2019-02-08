@@ -20,3 +20,9 @@
 ## Syllabus
 
 - [How to Learn Advanced Mathematics Without Heading to University](https://www.quantstart.com/articles/How-to-Learn-Advanced-Mathematics-Without-Heading-to-University-Part-1)
+
+# Lithium-ion
+
+## Mooc
+
+- [Introduction to battery-management systems|coursera](https://www.coursera.org/learn/battery-management-systems)
