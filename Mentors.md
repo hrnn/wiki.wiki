@@ -41,3 +41,7 @@
 
 - Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future by Ashlee Vance
 - The Space Barons: Elon Musk, Jeff Bezos, and the Quest to Colonize the Cosmos by Christian Davenport
+
+### Courses
+
+- [Modeling Report: Elon Musk's Business & Learning Strategies|udemy](https://www.udemy.com/elon-musk/)
