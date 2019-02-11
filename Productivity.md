@@ -14,3 +14,8 @@
 ## Tools
 
 - https://toggl.com - Best time tracker to track everything in your life
+
+# Networking
+
+## Tools
+- [Personal CRM](https://www.monicahq.com/)
