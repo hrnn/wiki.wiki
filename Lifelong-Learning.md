@@ -16,10 +16,6 @@
 - [University Studies for Student Veterans | edX](https://www.edx.org/course/university-studies-student-veterans-columbiax-ussv101x)
 > Although this course is targeted to veterans actually only interviews are very specific, the content in general is for everybody , it contains many interesting techniques you can try.
 - [Rapid Learner | Scott Young](http://rapid-learner-course.com/)
-
-
-### TODO
-
 - [Mindshift: Break Through Obstacles to Learning and Discover Your Hidden Potential](https://www.coursera.org/learn/mindshift)
 
 
@@ -27,9 +23,8 @@
 
 - Pragmatic Thinking and Learning: Refactor Your Wetware by Andy Hunt
 > This is book is the reason I have this wiki, highly recommended for engineers in general.
-
-### TODO
-
+- How to Read a Book by Mortimer J. Adler
+- A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra) by Barbara Oakley
 - Mindshift: Break Through Obstacles to Learning and Discover Your Hidden Potential by Barbara Oakley
 
 ## Articles
