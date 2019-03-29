@@ -38,6 +38,8 @@
 
 When I started using moocs for learning, I failed to finish them, not only failing the tests but also and more importantly acquiring the knowledge. I realized that my current learning techniques were not helpful for taking moocs, luckily I found one course that provides you with excellent learning techniques, it is called [Learning How to Learn](https://www.coursera.org/learn/learning-how-to-learn), after finishing it I started applying the techniques described in the course subsequently I started succeeding in my self learning projects such us moocs, books, etcs.
 
+- [Learning How to Learn course notes by sp527](https://pastebin.com/JNbGxvpQ)
+
 
 ## Notes
 
