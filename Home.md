@@ -17,6 +17,6 @@ One suggestion from Pragmatic Thinking and Learning book by Andy Hunt is to have
 
 ## Blogs I follow 
 
-- [Julia Evans](jvns.ca)
-- [Brendan Gregg](www.brendangregg.com)
-- [Algorithms Weekly by Petr Mitrichev](petr-mitrichev.blogspot.com)
+- [Julia Evans](https://jvns.ca/)
+- [Brendan Gregg](http://www.brendangregg.com)
+- [Algorithms Weekly by Petr Mitrichev](https://petr-mitrichev.blogspot.com)
