@@ -9,6 +9,11 @@
 ### RTSP
 ### HLS
 
+## Testing
+
+- [JavaScript Testing Practices and Principles|Frontend Masters](https://frontendmasters.com/courses/testing-practices-principles/)
+> Best introduction to jest I've found
+
 # Python
 
 ## Courses
