@@ -19,3 +19,8 @@
 
 - [Training Camp Argentina](http://trainingcamp.org.ar/)
 - [Brazilian ICPC Summer School - Unicamp](http://maratona.ic.unicamp.br/BrazilianICPCSummerSchool2018/)
+
+# Problem Solving Strategies
+
+## Books
+- How to Solve It by George Pólya
