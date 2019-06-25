@@ -14,6 +14,7 @@ One suggestion from Pragmatic Thinking and Learning book by Andy Hunt is to have
 - [Yoshua Wuyts](https://yoshuawuyts.gitbooks.io/knowledge/content/)
 - [Andrew Noske](http://andrewnoske.com/wiki/Main_Page)
 - [Gordon Brander](http://gordonbrander.com/pattern/)
+- [Nikita Voloboev](https://wiki.nikitavoloboev.xyz/)
 
 ## Blogs I follow 
 
