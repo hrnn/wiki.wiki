@@ -22,6 +22,7 @@
 
 ## Frameworks
 
+- [aiohttp](https://aiohttp.readthedocs.io/en/stable/)
 - [Twisted](https://twistedmatrix.com/trac/)
 - [Tornado](www.tornadoweb.org/)
 - [Celery](www.celeryproject.org/)
