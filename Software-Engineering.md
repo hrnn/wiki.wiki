@@ -100,6 +100,13 @@
 - [ClickHouse](https://clickhouse.yandex/)
 - [Ceph](https://ceph.com/)
 
+### Graph
+
+- [Neo4j](https://neo4j.com/)
+
+#### Courses
+
+- [Neo4j Graph Databases 101 for Data Scientists and Analysts | udemy](https://www.udemy.com/neo4j-graph-databases-101/)
 
 ### MongoDB
 
