@@ -148,6 +148,12 @@ Skill required to learn new codebases, review pull requests, learn from others.
 
 ## Debugging
 
+### Core Dump
+
+### NodeJS core dump
+
+- [Post-Mortem NodeJS Debugging || Thomas Watson](https://www.youtube.com/watch?v=r1WsosD1ZsU)
+
 ## Refactoring
 
 ## Testing
