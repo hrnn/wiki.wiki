@@ -26,7 +26,7 @@
 
 #### Why ?
 
-- Django and flask does not support
+- Django and flask does not support asycio
 - Good for microservices
 
 #### Recources
