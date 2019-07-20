@@ -33,6 +33,9 @@
 - [Mariatta, Andrew Svetlov - Hands-on Intro to aiohttp - PyCon 2019](https://www.youtube.com/watch?v=OxzVApXKWYM)
 
 ### [Twisted](https://twistedmatrix.com/trac/)
+#### Recources
+- [Why Twisted Is The Best And How It Will Make Your Application Awesome](https://www.youtube.com/watch?v=d_U9k6QPrlQ)
+
 ### [Tornado](www.tornadoweb.org/)
 ### [Celery](www.celeryproject.org/)
 ### [Airflow](https://airflow.apache.org/)
