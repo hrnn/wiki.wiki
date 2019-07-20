@@ -174,6 +174,8 @@ Skill required to learn new codebases, review pull requests, learn from others.
 
 ### Core Dump
 
+- [debugging in production | jbd.dev](https://jbd.dev/prod-debugging/)
+
 ### NodeJS core dump
 
 - [Post-Mortem NodeJS Debugging || Thomas Watson](https://www.youtube.com/watch?v=r1WsosD1ZsU)
