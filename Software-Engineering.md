@@ -22,12 +22,21 @@
 
 ## Frameworks
 
-- [aiohttp](https://aiohttp.readthedocs.io/en/stable/)
-- [Twisted](https://twistedmatrix.com/trac/)
-- [Tornado](www.tornadoweb.org/)
-- [Celery](www.celeryproject.org/)
-- [Airflow](https://airflow.apache.org/)
-- [Luigi](https://github.com/spotify/luigi)
+### [aiohttp](https://aiohttp.readthedocs.io/en/stable/)
+
+#### Why ?
+
+- Django and flask does not support
+- Good for microservices
+
+#### Recources
+- [Mariatta, Andrew Svetlov - Hands-on Intro to aiohttp - PyCon 2019](https://www.youtube.com/watch?v=OxzVApXKWYM)
+
+### [Twisted](https://twistedmatrix.com/trac/)
+### [Tornado](www.tornadoweb.org/)
+### [Celery](www.celeryproject.org/)
+### [Airflow](https://airflow.apache.org/)
+### [Luigi](https://github.com/spotify/luigi)
 
 # Software Architecture
 
