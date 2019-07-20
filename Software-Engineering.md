@@ -1,5 +1,11 @@
 # JavaScript
 
+## V8
+
+### Resources
+
+- [JavaScript Engine Internals for JavaScript Developers - talk](https://www.youtube.com/watch?v=-lt6a9kbc_k)
+
 ### Promises 
 
 ### Async/Await
