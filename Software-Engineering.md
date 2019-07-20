@@ -1,10 +1,16 @@
 # JavaScript
 
+## Internals
+
+- [JavaScript Engines: The Good Parts™ - Mathias Bynens & Benedikt Meurer - JSConf EU 2018](https://www.youtube.com/watch?v=5nmpokoRaZI)
+
 ## V8
 
 ### Resources
 
 - [JavaScript Engine Internals for JavaScript Developers - talk](https://www.youtube.com/watch?v=-lt6a9kbc_k)
+
+## Concepts
 
 ### Promises 
 
