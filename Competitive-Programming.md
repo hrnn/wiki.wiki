@@ -24,3 +24,12 @@
 
 ## Books
 - How to Solve It by George Pólya
+
+## C++
+
+- [Introduction to Programming in C Specialization | coursera](https://www.coursera.org/specializations/c-programming)
+- [Искусство разработки на современном C++ Specialization | coursera](https://www.coursera.org/specializations/c-plus-plus-modern-development)
+
+### STL
+
+- [The C++ Standard Library - A Tutorial and Reference by Nicolai M. Josuttis](http://www.josuttis.com/libbook/)
