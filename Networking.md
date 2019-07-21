@@ -14,6 +14,11 @@
 
 # Protocols
 
+## QUIC
+
+- [QUIC: Design Document and Specification Rationale](https://docs.google.com/document/d/1RNHkx_VvKWyWg6Lr8SZ-saqsQx7rFV-ev2jRFUoVD34/mobilebasic)
+- [Google’s QUIC protocol: moving the web from TCP to UDP](https://ma.ttias.be/googles-quic-protocol-moving-web-tcp-udp/)
+
 ## Routing
 
 ### Articles
