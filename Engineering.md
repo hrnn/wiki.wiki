@@ -23,6 +23,10 @@
 
 # Lithium-ion
 
+## Books
+
+- Bottled Lightning: Superbatteries, Electric Cars, and the New Lithium Economy by Seth Fletcher
+
 ## Mooc
 
 - [Introduction to battery-management systems|coursera](https://www.coursera.org/learn/battery-management-systems)
