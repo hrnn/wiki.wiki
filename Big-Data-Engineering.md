@@ -13,6 +13,10 @@
 
 # Distributed Systems
 
+## Kappa Architecture
+
+## Lambda Architecture
+
 ## Courses
 
 - [Cloud Computing Specialization | coursera](https://www.coursera.org/specializations/cloud-computing)
