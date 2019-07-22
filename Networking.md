@@ -38,6 +38,10 @@
 
 #### SAML
 
+#### OpenID
+
+#### AD/LDAP
+
 #### OAuth 2.0
 
 #### SSO
