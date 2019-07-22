@@ -19,6 +19,9 @@
 - [QUIC: Design Document and Specification Rationale](https://docs.google.com/document/d/1RNHkx_VvKWyWg6Lr8SZ-saqsQx7rFV-ev2jRFUoVD34/mobilebasic)
 - [Google’s QUIC protocol: moving the web from TCP to UDP](https://ma.ttias.be/googles-quic-protocol-moving-web-tcp-udp/)
 
+### 0-RTT Handshakes 
+- [overview](https://ldapwiki.com/wiki/0-RTT%20Handshakes)
+
 ## Routing
 
 ### Articles
