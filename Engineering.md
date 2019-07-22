@@ -21,6 +21,11 @@
 
 - [How to Learn Advanced Mathematics Without Heading to University](https://www.quantstart.com/articles/How-to-Learn-Advanced-Mathematics-Without-Heading-to-University-Part-1)
 
+
+### Altium Designer
+### Verilog HDL
+### SolidWorks
+
 # Lithium-ion
 
 ## Books
