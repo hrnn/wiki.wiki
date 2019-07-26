@@ -12,6 +12,12 @@ Notice that I mainly use ubuntu or debian for my studies and working environment
 
 ## Kernel
 
+## Virtual Machines
+
+### Libvirt
+
+- [Libvirt: Hypervisor independent virtual machine management](https://www.youtube.com/watch?v=qr3d-4ctZk4)
+
 ## Containerization Technologies 
 
 - Docker
