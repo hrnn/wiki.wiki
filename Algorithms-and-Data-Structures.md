@@ -4,9 +4,13 @@
 
 - [Algorithms | coursera](https://es.coursera.org/specializations/algorithms)
 
-### TODO
-
 ## Books
+
+|  | Book | Notes |
+|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|-------|
+| ![](https://www.pearsonhighered.com/assets/bigcovers/0/3/2/1/0321295358.jpg) | Algorithm Design by Jon Kleinberg, Éva Tardos |  |
+| ![](https://mitpress.mit.edu/sites/default/files/styles/large_book_cover/http/mitp-content-server.mit.edu%3A18180/books/covers/cover/%3Fcollid%3Dbooks_covers_0%26isbn%3D9780262033848%26type%3D.jpg?itok=0zBreuLA) | Introduction to Algorithms, Third Edition By Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein |  |
+| ![](https://media.wiley.com/product_data/coverImage300/10/11183359/1118335910.jpg) | Algorithm Design and Applications by Michael T. Goodrich, Roberto Tamassia |  |
 
 ## Wikis
 
