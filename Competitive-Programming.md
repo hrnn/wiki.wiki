@@ -4,16 +4,15 @@
 
 ## Books
 
-- Competitive Programming 3: The New Lower Bound of Programming Contests Book by Felix Halim and Steven Halim
+|  | Book | Notes |
+|-----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|-------|
+| ![](https://cpbook.net/img/cp3.png) | Competitive Programming 3: The New Lower Bound of Programming Contests Book by Felix Halim and Steven Halim |  |
+| ![](https://media.springernature.com/lw150/springer-static/cover/book/978-3-319-72547-5.jpg?as=jpg) | Guide to Competitive Programming Learning and Improving Algorithms Through Contests by Laaksonen, Antti |  |
+| ![](https://images-na.ssl-images-amazon.com/images/I/51PKTK%2B9LJL.jpg) | Dynamic Programming for Coding Interviews: A Bottom-Up approach to problem solving by Meenakshi |  |
+| | [Competitive Programmer's Handbook](https://cses.fi/book.pdf) by Antti Laaksonen | |
+| | [Handbook of geometry for competitive programmers](https://vlecomte.github.io/cp-geo.pdf) by Victor Lecomte | |
 
-- Guide to Competitive Programming Learning and Improving Algorithms Through Contests by Laaksonen, Antti
 
-- [Competitive Programmer's Handbook](https://cses.fi/book.pdf) by Antti Laaksonen
-
-- [Handbook of geometry for competitive programmers](https://vlecomte.github.io/cp-geo.pdf) by Victor Lecomte
-
-- Dynamic Programming for Coding Interviews: A Bottom-Up approach to problem solving by Meenakshi
-### TODO
 
 ## Training Camps
 
