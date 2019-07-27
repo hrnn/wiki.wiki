@@ -7,7 +7,10 @@
 
 ## Books
 
-- The Making of an Expert Engineer by James Trevelyan
+|  | Book | Notes |
+|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|-------|
+| ![](https://images.tandf.co.uk/common/jackets/amazon/978113802/9781138026926.jpg) | The Making of an Expert Engineer by James Trevelyan |  |
+|  |  |  |
 
 
 # Physics
@@ -30,7 +33,11 @@
 
 ## Books
 
-- Bottled Lightning: Superbatteries, Electric Cars, and the New Lithium Economy by Seth Fletcher
+|  | Book | Notes |
+|-----------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|-------|
+| ![](https://images-na.ssl-images-amazon.com/images/I/510Us2Nlg-L._SX329_BO1,204,203,200_.jpg) | Bottled Lightning: Superbatteries, Electric Cars, and the New Lithium Economy by Seth Fletcher |  |
+| ![](https://images.springer.com/sgw/books/medium/9781402076282.jpg) | Lithium Batteries Science and Technology Editors: Nazri, Gholam-Abbas, Pistoia, Gianfranco |  |
+|  |  |  |
 
 ## Mooc
 
