@@ -10,6 +10,12 @@
 
 - [JavaScript Engine Internals for JavaScript Developers - talk](https://www.youtube.com/watch?v=-lt6a9kbc_k)
 
+## Frameworks
+
+### Jest
+
+- [JavaScript Testing Practices and Principles](https://frontendmasters.com/courses/testing-practices-principles/)
+
 ## Concepts
 
 ### Promises 
