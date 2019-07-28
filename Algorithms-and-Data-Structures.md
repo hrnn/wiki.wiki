@@ -1,8 +1,8 @@
 ## Courses
 
 - [Data Structures and Algorithms Specialization | coursera](https://www.coursera.org/specializations/data-structures-algorithms)
-
-- [Algorithms | coursera](https://es.coursera.org/specializations/algorithms)
+- [Algorithms Specialization| coursera](https://es.coursera.org/specializations/algorithms)
+- [Introduction to Discrete Mathematics for Computer Science Specialization | coursera](https://www.coursera.org/specializations/discrete-mathematics)
 
 ## Books
 
