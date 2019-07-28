@@ -20,6 +20,10 @@
 
 ## Lambda Architecture
 
+# Contests
+
+- [Distributed Code Jam](https://codingcompetitions.withgoogle.com/past-competitions/distributed)
+
 ## Courses
 
 - [Cloud Computing Specialization | coursera](https://www.coursera.org/specializations/cloud-computing)
