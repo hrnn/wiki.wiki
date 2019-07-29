@@ -1,5 +1,9 @@
 ## Courses
 
+- [GT - Introduction to Operating Systems | udacity](https://www.udacity.com/course/introduction-to-operating-systems--ud923)
+- [GT - Advanced Operating Systems | udacity](https://www.udacity.com/course/advanced-operating-systems--ud189)
+- [GT - Refresher - Advanced OS | udacity](https://www.udacity.com/course/gt-refresher-advanced-os--ud098)
+
 ## Books
 
 |  | Book | Notes |
