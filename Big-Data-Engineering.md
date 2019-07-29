@@ -7,9 +7,9 @@
 |  | Book | Notes |
 |---|---|---|
 | ![](https://www.oreilly.com/library/cover/9780071843669/360h/) | Web Scalability for Startup Engineers by Artur Ejsmont |  |
-| ![](https://www.oreilly.com/library/cover/9781491903063/360h/) | Designing Data-Intensive Applications by Martin Kleppmann | |
-| ![](https://www.oreilly.com/library/cover/9781492047094/360h/) | Programming Kubernetes: Developing Cloud-Native Applications by Stefan Schimanski, Michael Hausenblas |  |
+| ![](https://www.oreilly.com/library/cover/9781491903063/360h/) | Designing Data-Intensive Applications by Martin Kleppmann | [Book Review by Henrik Warne](https://henrikwarne.com/2019/07/27/book-review-designing-data-intensive-applications/) |
 | ![](https://www.oreilly.com/library/cover/9781491983867/360h/) | Streaming Systems: The What, Where, When, and How of Large-Scale Data Processing by Tyler Akidau, Slava Chernyak, Reuven Lax
+| ![](https://www.oreilly.com/library/cover/9781492047094/360h/) | Programming Kubernetes: Developing Cloud-Native Applications by Stefan Schimanski, Michael Hausenblas |  |
  |  |
 
 
