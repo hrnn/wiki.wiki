@@ -1,16 +1,17 @@
 ## Courses
 
-### Finished courses and reviews
-
 - [TCP/IP Training Video A Definitive & Easy To Follow Course | Udemy](https://www.udemy.com/tcp-ip-training/)
 - [Networking for Web Developers | Udacity](https://www.udacity.com/course/networking-for-web-developers--ud256)
   - I used docker instead of vagrant or vps for this course see [ud-networking-for-web-developers](https://github.com/hrnn/ud-networking-for-web-developers)
-
-### TODO
+- [GT - Computer Networking | udacity](https://www.udacity.com/course/computer-networking--ud436)
 
 ## Books
 
-- High Performance Browser Networking by Ilya Grigorik
+|  | Book | Notes |
+|-----------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------|-------|
+| ![](https://www.oreilly.com/library/cover/9781449344757/360h/) | [High Performance Browser Networking](https://hpbn.co/) by Ilya Grigorik |  |
+| ![](https://www.pearsonhighered.com/assets/bigcovers/0/1/3/3/0133594149.jpg) | Computer Networking: A Top-Down Approach, 7th Ed by James Kurose, Keith Ross |  |
+| ![](https://www.packtpub.com/media/catalog/product/cache/e4d64343b1bc593f1c5348fe05efa4a6/b/1/b10652.png) | Mastering Python Networking - 2nd Ed by Eric Chou |  |
 
 # Protocols
 
