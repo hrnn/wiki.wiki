@@ -4,6 +4,7 @@
 - [Networking for Web Developers | Udacity](https://www.udacity.com/course/networking-for-web-developers--ud256)
   - I used docker instead of vagrant or vps for this course see [ud-networking-for-web-developers](https://github.com/hrnn/ud-networking-for-web-developers)
 - [GT - Computer Networking | udacity](https://www.udacity.com/course/computer-networking--ud436)
+- [The Bits and Bytes of Computer Networking | coursera](https://www.coursera.org/learn/computer-networking)
 
 ## Books
 
