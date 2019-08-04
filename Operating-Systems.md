@@ -24,6 +24,8 @@ Notice that I mainly use ubuntu or debian for my studies and working environment
 
 ## Kernel
 
+- [Writing Boot Sector Code](https://susam.in/blog/writing-boot-sector-code/)
+
 ## Virtual Machines
 
 ### Libvirt
