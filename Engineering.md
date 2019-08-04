@@ -31,6 +31,8 @@
 
 # Lithium-ion
 
+- [Революция закончилась. Есть ли альтернатива литий-ионному аккумулятору?](https://habr.com/en/company/toshibarus/blog/462185/)
+
 ## Books
 
 |  | Book | Notes |
