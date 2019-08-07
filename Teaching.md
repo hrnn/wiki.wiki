@@ -50,6 +50,10 @@
 
 ## Bootcamp
 
+### Google
+
+- [Python Class](https://developers.google.com/edu/python/)
+
 ### Yandex
 
 - [School of Data Science](https://yandexdataschool.com/edu-process)
