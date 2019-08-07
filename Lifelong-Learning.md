@@ -33,6 +33,7 @@
 - [The FAST Learning Framework](https://www.contemplationsblog.com/blog/fast-learning)
 - [How to Study Machine Learning](https://www.youtube.com/watch?v=waXHrc2m9K8)
   - The techniques described in this video can be applied in any topic.
+- [Lessons on a better way to learn](https://get21stnight.com/lessons-on-a-better-way-to-learn/)
 
 # Moocs
 
