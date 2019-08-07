@@ -34,6 +34,7 @@
 - [How to Study Machine Learning](https://www.youtube.com/watch?v=waXHrc2m9K8)
   - The techniques described in this video can be applied in any topic.
 - [Lessons on a better way to learn](https://get21stnight.com/lessons-on-a-better-way-to-learn/)
+ - [Learn like an athlete, knowledge workers should train](https://marginalrevolution.com/marginalrevolution/2019/07/learn-like-an-athlete-knowledge-workers-should-train.html)
 
 # Moocs
 
