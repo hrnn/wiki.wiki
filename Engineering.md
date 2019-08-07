@@ -10,7 +10,7 @@
 |  | Book | Notes |
 |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|-------|
 | ![](https://images.tandf.co.uk/common/jackets/amazon/978113802/9781138026926.jpg) | The Making of an Expert Engineer by James Trevelyan |  |
-|  |  |  |
+| ![](https://images-na.ssl-images-amazon.com/images/I/41p7Ty0Hx9L._SX331_BO1,204,203,200_.jpg) | The Effective Engineer: How to Leverage Your Efforts In Software Engineering to Make a Disproportionate and Meaningful Impact by Edmond Lau | [5 lessons software engineers can learn from “The Effective Engineer”](https://blog.veamly.com/effective-engineer-lessons/) |
 
 
 # Physics
