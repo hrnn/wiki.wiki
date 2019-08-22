@@ -12,6 +12,10 @@
 
 ## Frameworks
 
+### React
+
+- [Using TypeScript with React](https://simonknott.de/articles/Using-TypeScript-with-React.html)
+
 ### Jest
 
 - [JavaScript Testing Practices and Principles](https://frontendmasters.com/courses/testing-practices-principles/)
