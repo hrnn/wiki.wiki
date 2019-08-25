@@ -41,3 +41,20 @@
 - Product road-map
 - Channels and promotion methods
 - Presentation of product ideas taking into account the interests of stakeholders
+
+***
+- How are IT products created and what is product and project management.
+- Key tools for qualitative and quantitative hypothesis testing.
+- Technical fundamentals and architecture of modern web and mobile applications.
+- Data analysis at a basic level.
+- What is marketing and what tasks can it solve.
+- Who is a product marketer and what is the specificity of his work.
+- Basic marketing tools.
+- What are the key metrics and how to influence them.
+- How to organize the launch of a grocery feature.
+- How to avoid common mistakes.
+- What tasks do product analysts solve and how do they help teams make data-driven decisions.
+- How to choose and design metrics that allow you to monitor the status of the product.
+- How to analyze user behavior within the product and find problems that hinder growth.
+- How to analyze errors, do RFM segmentation, cheaply test hypotheses.
+- How to build business models and consider not only unit economics.
