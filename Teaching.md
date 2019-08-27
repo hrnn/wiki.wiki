@@ -13,8 +13,7 @@
 6. [Software Testing - How to Make Software Fail | udacity](https://www.udacity.com/course/software-testing--cs258)
 7. [Software Debugging - Automating the Boring Tasks | udacity](https://www.udacity.com/course/software-debugging--cs259) 
 8. [Writing READMEs - Because Code is for Humans, Too | udacity](https://www.udacity.com/course/writing-readmes--ud777)
-
-
+- [curl exercises](https://jvns.ca/blog/2019/08/27/curl-exercises/)
 
 ### Front End
 
