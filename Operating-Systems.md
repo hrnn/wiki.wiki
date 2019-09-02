@@ -20,6 +20,10 @@ Notice that I mainly use ubuntu or debian for my studies and working environment
 
 ## Scripting
 
+### SSH
+
+- [Building interactive SSH applications](https://drewdevault.com/2019/09/02/Interactive-SSH-programs.html)
+
 ## Troubleshooting
 
 ## Kernel
