@@ -20,6 +20,10 @@
 
 ## Lambda Architecture
 
+## References
+
+- [Dev.Poga's recommended reading list](https://devpoga.org/distributed_system/)
+
 # Contests
 
 - [Distributed Code Jam](https://codingcompetitions.withgoogle.com/past-competitions/distributed)
