@@ -55,9 +55,7 @@ When I started using moocs for learning, I failed to finish them, not only faili
 
 ## Distributed Systems (2017-2018)
 
-## Artificial Intelligence 2018
-
-- [x] Join Local School of AI Chapter 
+## [Machine Learning](https://github.com/hrnn/wiki/wiki/Machine-Learning)
 
 ## Georgia Tech OMS CS 2019
 
