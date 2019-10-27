@@ -170,6 +170,10 @@
 
 - [Remote Code Execution on a Facebook server](https://blog.scrt.ch/2018/08/24/remote-code-execution-on-a-facebook-server/)
 
+## Cache Poisoned Denial of Service
+
+- [CPDoS: Cache Poisoned Denial of Service](https://cpdos.org/)
+
 # Practices
 
 ## Reading Code
