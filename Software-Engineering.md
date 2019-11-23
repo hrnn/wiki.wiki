@@ -164,6 +164,10 @@
 
 ## Same Origin Policy
 
+## Server-side request forgery
+
+- [How AWS's EC2 Instance Metadata V2 Prevents SSRF](https://dev.to/artis3n/how-aws-s-ec2-instance-metadata-v2-prevents-ssrf-3ip0)
+
 ## CORS
 
 ## Remote Code Execution
