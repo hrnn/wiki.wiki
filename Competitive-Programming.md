@@ -1,6 +1,7 @@
 ## Courses
 
 - [Competitive Programmer's Core Skills | coursera](https://www.coursera.org/learn/competitive-programming-core-skills)
+- [Computational Geometry | coursera](https://www.coursera.org/learn/computational-geometry)
 
 ## Books
 
