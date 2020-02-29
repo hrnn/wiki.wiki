@@ -4,6 +4,7 @@
 - [Structured Streaming DataSourceV2 writer API design](https://docs.google.com/document/d/1PJYfb68s2AG7joRWbhrgpEWhrsPqbhyRwUVl9V1wPOE)
 - [Barrier Execution Mode](https://docs.google.com/document/d/1GvcYR6ZFto3dOnjfLjZMtTezX0W5VYN9w1l4-tQXaZk)
 - [Apache Beam](https://cwiki.apache.org/confluence/display/BEAM/Design+Documents)
+- [Cockroach](https://docs.google.com/document/d/11k2EmhLGSbViBvi6_zFEiKzuXxYF49ZuuDJLe6O8gBU)
 
 # JavaScript
 
