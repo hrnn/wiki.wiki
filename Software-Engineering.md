@@ -1,3 +1,10 @@
+# Design Documents Examples
+- [Catalyst Query Optimization Framework](https://docs.google.com/document/d/1Hc_Ehtr0G8SQUg69cmViZsMi55_Kf3tISD9GPGU5M1Y)
+- [Data Source V2 API Improvement](https://docs.google.com/document/d/1DDXCTCrup4bKWByTalkXWgavcPdvur8a4eEu8x1BzPM)
+- [Structured Streaming DataSourceV2 writer API design](https://docs.google.com/document/d/1PJYfb68s2AG7joRWbhrgpEWhrsPqbhyRwUVl9V1wPOE)
+- [Barrier Execution Mode](https://docs.google.com/document/d/1GvcYR6ZFto3dOnjfLjZMtTezX0W5VYN9w1l4-tQXaZk)
+- [Apache Beam](https://cwiki.apache.org/confluence/display/BEAM/Design+Documents)
+
 # JavaScript
 
 ## Internals
