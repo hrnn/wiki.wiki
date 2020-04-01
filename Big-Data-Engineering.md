@@ -16,6 +16,8 @@
 - 
 # Distributed Systems
 
+- [Programming Models for Distributed Computing](https://heather.miller.am/teaching/cs7680/)
+
 ## Kappa Architecture
 
 ## Lambda Architecture
