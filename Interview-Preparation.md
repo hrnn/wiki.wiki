@@ -1,5 +1,12 @@
-## Learning Paths at github
+# Algorithms and Data Structures
 
+# System Design
+
+# Low Level Design
+
+# Object Oriented Design
+
+# General
 
 ## Books
 
