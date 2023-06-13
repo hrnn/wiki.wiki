@@ -5,6 +5,7 @@
 - [Barrier Execution Mode](https://docs.google.com/document/d/1GvcYR6ZFto3dOnjfLjZMtTezX0W5VYN9w1l4-tQXaZk)
 - [Apache Beam](https://cwiki.apache.org/confluence/display/BEAM/Design+Documents)
 - [Cockroach](https://docs.google.com/document/d/11k2EmhLGSbViBvi6_zFEiKzuXxYF49ZuuDJLe6O8gBU)
+- [Ruby parser](https://docs.google.com/document/d/1x74L_paTxS_h8_OtQjDoLVgxZP6Y96WOJ1LdLNb4BKM/edit#heading=h.6eyajfy04xhw)
 
 # JavaScript
 
